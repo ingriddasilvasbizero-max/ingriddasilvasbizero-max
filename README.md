@@ -32,7 +32,7 @@ aprendendo na prática através de projetos reais construídos em aula.
 - 🎓 Cursando: *Desenvolvimento de Sistemas*
 - 📱 Atualmente aprendendo: desenvolvimento Android com Java e XML, Prototipagem, teste de software,
 - 🚀 Projeto do semestre: *KlyTask*
-- 🌱 Objetivo: * Me formar e conseguir meu primeiro estágio em TI*
+- 🌱 Objetivo:  Me formar e conseguir meu primeiro estágio em TI.
 
 ---
 
